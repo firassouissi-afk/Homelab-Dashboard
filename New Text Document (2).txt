@@ -1,1 +1,0 @@
-node Desktop/website/server/index.js
